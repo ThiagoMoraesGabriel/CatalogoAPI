@@ -1,0 +1,87 @@
+/* Container principal com fundo preto */
+.lojaContainer {
+  background-color: black;
+  min-height: 100vh;
+  padding: 40px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.tituloLoja {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Grid de vitrine */
+.gridProdutos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Card do produto */
+.produtoCard {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  /* Detalhe azul: uma borda inferior elegante */
+  border-bottom: 5px solid #3498db;
+  cursor: pointer;
+}
+
+/* Hover no Card: Fica levemente azulado e sobe */
+.produtoCard:hover {
+  background-color: #f0f7ff;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(52, 152, 219, 0.2);
+}
+
+/* Imagem maior */
+.produtoImagem {
+  width: 100%;
+  height: 160px; /* Aumentado de 100px para 160px */
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+/* Letras menores para o título */
+.produtoTitulo {
+  font-size: 10px; /* Tamanho reduzido conforme pedido */
+  color: #333;
+  height: 35px;
+  overflow: hidden;
+  margin: 10px 0;
+  line-height: 1.2;
+}
+
+.produtoPreco {
+  font-weight: bold;
+  color: #27ae60;
+  font-size: 1.1rem;
+}
+
+/* Botão com Hover */
+.btnDetalhes {
+  display: block;
+  margin-top: 10px;
+  text-decoration: none;
+  background-color: #3498db;
+  color: #fff;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btnDetalhes:hover {
+  background-color: #2980b9; /* Azul mais escuro no hover */
+  letter-spacing: 0.5px;
+}
